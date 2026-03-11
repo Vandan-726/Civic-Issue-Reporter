@@ -1,0 +1,10 @@
+node_modules/
+.env
+firebaseServiceAccountKey.json
+uploads/*
+!uploads/.gitkeep
+database.sqlite
+logs.txt
+test_*.js
+dummy.jpg
+.DS_Store
